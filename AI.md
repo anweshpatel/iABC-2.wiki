@@ -7,7 +7,7 @@ Ability of a computer/system to correctly interpret external data, to learn from
 
 ## Neurons
 
-![](https://en.wikipedia.org/wiki/Multipolar_neuron#/media/File:Blausen_0657_MultipolarNeuron.png)
+![Neuron in human body](https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Blausen_0657_MultipolarNeuron.png/1024px-Blausen_0657_MultipolarNeuron.png)
 
 The dendrites collect the inputs from the various sensory points on the body.
 
